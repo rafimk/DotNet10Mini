@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NsDepCopConfig>
+    <Allowed From="*" To="*" />
+
+    <Disallowed From="DotNet10.Web.Domain.*"
+				To="DotNet10.Web.Infrastructure.*" />
+    
+    <Disallowed From="DotNet10.Web.CartFeatures.*"
+				To="DotNet10.Web.Infrastructure.*" />
+    
+    <Disallowed From="DotNet10.Web.ProductFeatures.*"
+				To="DotNet10.Web.Infrastructure.*" />
+    
+    <Disallowed From="DotNet10.Web.Domain.OrderAggregate.*"
+				To="DotNet10.Web.Domain.CartAggregate.*" />
+
+    <AnalyzerConfig>
+        <IssueKind Name="IllegalDependency" Severity="Error" />
+    </AnalyzerConfig>
+</NsDepCopConfig>
